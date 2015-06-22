@@ -1,6 +1,6 @@
 Welcome to the Sub-Downloader wiki!
 
-After doing as mentioned in the **README.md**, you need to create a *service* that is just going to call *main_script.py*. Just follow the steps and you will be done!
+After doing as mentioned in **README.md**, you need to create a *service* that is just going to call *main_script.py*. Just follow the steps and you will be done!
 
  
 1. Do a *SpotLight* search for *Automator*. Click on it.
