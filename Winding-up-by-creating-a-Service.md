@@ -14,5 +14,5 @@ After doing as mentioned in **README.md**, you need to create a *service* that i
         do
             python main_script.py "$f"
         done
-6. Choose `to arguments` in the `Pass input` option.
+6. Choose `to arguments` in the `Pass input` drop down menu in *Run Shell Script*.
 7. **Save!!**. Name it anything you want. **Note: This is the name that will appear when you will be using the service**
